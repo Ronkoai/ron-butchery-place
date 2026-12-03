@@ -2,7 +2,7 @@
 
 융재 님(고용재 / Ron Ko)의 퍼스널 브랜딩 홈페이지. 정적 HTML/CSS/JS라 빌드 도구 없이 파일을 그대로 열거나 GitHub Pages에 올리면 바로 동작해요.
 
-전 세계 F&B 파트너·컨설팅 의뢰인·C레벨 서치를 염두에 두고, 18년차 부처·그릴마스터이자 한우 오마카세 셰프, 그리고 푸드테크 CPO라는 세 축을 한 사이트에 담았습니다.
+전 세계 F&B 파트너·컨설팅 의뢰인·C레벨 서치를 염두에 두고, 부처·그릴마스터이자 한우 오마카세 셰프, 그리고 푸드테크 CPO라는 세 축을 한 사이트에 담았습니다.
 
 ## 폴더 구조
 
@@ -11,6 +11,7 @@ index.html              Home — 히어로(지표 4개) → Global projects 2025
 about.html              About — 소개, 연대기(실제 입·퇴사 월), Interests & travel
 archive.html            Archive — 필터 갤러리(전체/출장·세미나/정육·다이닝·R&D/여행·취미) + 집필 섹션
 builds.html             AI Builds — AI로 만든 앱·시스템(시작→이거하자→현업 시스템→2026 배움→만기곰·그릴 앱)
+lecture.html            Lecture — 강연·컨설팅 3종 소개, 진행 조건, 문의(개인 메일)·제안서 PDF
 contact.html            Contact — 메일, 위치·활동 범위, 자주 묻는 세 가지
 css/style.css           전체 스타일 (컬러·폰트 토큰은 :root)
 js/main.js              모바일 메뉴 토글, 스크롤 등장 효과
@@ -26,6 +27,7 @@ images/home/            히어로 사진(흑백 발골)
 images/builds/          AI Builds 페이지 사진(세미나·강의·앱 화면 — 긴 변 1200~1600px로 축소)
 images/shared/          스탬프 로고
 images/archive/         아카이브 사진 (YYYY/YYYY-MM-DD_slug/파일명.jpg + thumbs/)
+assets/docs/            배포용 문서 — 고용재_고기강연_제안서.pdf
 ```
 
 ## 사진 추가하는 법 — 세 단계
@@ -78,7 +80,7 @@ images/archive/         아카이브 사진 (YYYY/YYYY-MM-DD_slug/파일명.jpg 
 - 홍콩 컷은 **본인(검은 조리복)이 나오는 사진만** 사용했습니다.
 - 가족·지인 얼굴이 나오는 컷은 본인 승인 범위 안에서만 넣었습니다.
 - 연대기의 입·퇴사 연월은 이력서(잡코리아·경력기술서) 기준입니다. 현 직장(푸드테크 스타트업)은 2023.12 입사.
-- 재직 중인 회사 이름과 제품명은 사이트 어디에도 노출하지 않습니다 — 서술·연대기·캡션 모두 "a food-tech startup"으로 표기합니다. 연락처 메일 `ron@deeplant.com`만 예외입니다(본인 확인).
+- 재직 중인 회사 이름과 제품명은 사이트 어디에도 노출하지 않습니다 — 서술·연대기·캡션 모두 "a food-tech startup"으로 표기합니다. 연락처 메일 `ron@deeplant.com`만 예외입니다(본인 확인). 단, 강연 페이지 `lecture.html`은 개인 활동이라 문의 메일을 `rhdydwo@gmail.com`으로 분리했습니다.
 - 유튜브는 `https://www.youtube.com/@cpo_ron` (`고기인문학 | 고용재`) — `contact.html`의 `YouTube` 행과 `index.html` CTA·푸터, 각 페이지 푸터에 링크로 걸려 있습니다.
 
 ## 아직 없는 것

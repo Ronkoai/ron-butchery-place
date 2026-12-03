@@ -19,7 +19,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LANGS = ["ko", "ja", "zh", "es"]
-PAGES = ["index.html", "about.html", "archive.html", "builds.html", "contact.html"]
+PAGES = ["index.html", "about.html", "archive.html", "builds.html", "lecture.html", "contact.html"]
 BANNED = ["deepplant", "딥플랜트"]
 
 problems = []
